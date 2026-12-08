@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="45%" r="75%">
+      <stop offset="0" stop-color="#2b3a55"/><stop offset="1" stop-color="#0d1220"/>
+    </radialGradient>
+    <radialGradient id="belly" cx="50%" cy="40%" r="60%">
+      <stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#dfe3ea"/>
+    </radialGradient>
+    <linearGradient id="beak" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffd23a"/><stop offset="1" stop-color="#f29b0c"/>
+    </linearGradient>
+  </defs>
+  <rect width="1920" height="1080" fill="url(#bg)"/>
+  <g fill="#ffffff" opacity="0.5">
+    <circle cx="200" cy="150" r="2"/><circle cx="420" cy="320" r="1.5"/><circle cx="1650" cy="180" r="2"/>
+    <circle cx="1500" cy="420" r="1.5"/><circle cx="300" cy="800" r="1.5"/><circle cx="1750" cy="850" r="2"/>
+    <circle cx="700" cy="120" r="1.5"/><circle cx="1250" cy="90" r="2"/><circle cx="1100" cy="950" r="1.5"/>
+  </g>
+  <ellipse cx="960" cy="905" rx="260" ry="34" fill="#000" opacity="0.35"/>
+  <g transform="translate(960 560)">
+    <!-- cuerpo -->
+    <path d="M0,-330 C140,-330 190,-200 190,-80 C190,40 260,150 230,260 C205,345 110,350 0,350 C-110,350 -205,345 -230,260 C-260,150 -190,40 -190,-80 C-190,-200 -140,-330 0,-330 Z" fill="#1b1b1f"/>
+    <!-- aletas -->
+    <path d="M-185,-10 C-270,60 -300,190 -250,250 C-215,200 -200,120 -175,60 Z" fill="#141417"/>
+    <path d="M185,-10 C270,60 300,190 250,250 C215,200 200,120 175,60 Z" fill="#141417"/>
+    <!-- barriga -->
+    <path d="M0,-170 C100,-170 140,-60 150,40 C165,170 140,320 0,330 C-140,320 -165,170 -150,40 C-140,-60 -100,-170 0,-170 Z" fill="url(#belly)"/>
+    <!-- ojos -->
+    <ellipse cx="-55" cy="-200" rx="42" ry="56" fill="#fff"/>
+    <ellipse cx="55" cy="-200" rx="42" ry="56" fill="#fff"/>
+    <ellipse cx="-45" cy="-190" rx="18" ry="26" fill="#111"/>
+    <ellipse cx="45" cy="-190" rx="18" ry="26" fill="#111"/>
+    <circle cx="-39" cy="-200" r="7" fill="#fff"/><circle cx="51" cy="-200" r="7" fill="#fff"/>
+    <!-- pico -->
+    <path d="M-70,-130 C-40,-160 40,-160 70,-130 C50,-100 -50,-100 -70,-130 Z" fill="url(#beak)"/>
+    <path d="M-60,-125 C-30,-90 30,-90 60,-125 C40,-110 -40,-110 -60,-125 Z" fill="#d9820a"/>
+    <!-- patas -->
+    <path d="M-170,330 C-230,345 -250,375 -200,385 C-150,395 -80,390 -50,370 C-40,345 -90,320 -170,330 Z" fill="url(#beak)"/>
+    <path d="M170,330 C230,345 250,375 200,385 C150,395 80,390 50,370 C40,345 90,320 170,330 Z" fill="url(#beak)"/>
+  </g>
+</svg>
